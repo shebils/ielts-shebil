@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IELTS General – Shebil Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>IELTS General – Shebil Edition</h1>
+    <p>Professional General Training Practice Portal</p>
+</header>
+
+<div class="container">
+
+    <div class="card" onclick="showSection('reading')">
+        ?? Reading Practice
+    </div>
+
+    <div class="card" onclick="showSection('writing')">
+        ? Writing Practice
+    </div>
+
+    <div class="card" onclick="showSection('speaking')">
+        ?? Speaking Practice
+    </div>
+
+    <div class="card" onclick="showSection('band')">
+        ?? Band Calculator
+    </div>
+
+</div>
+
+<div id="content"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
